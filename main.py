@@ -1,5 +1,3 @@
-import csv
-
 import requests
 from requests.exceptions import HTTPError
 import pandas as pd
